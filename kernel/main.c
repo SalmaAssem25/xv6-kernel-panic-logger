@@ -12,6 +12,9 @@ main()
 {
   if(cpuid() == 0){
     consoleinit();
+    klog("Kernel logger initialized");
+    klog("xv6 boot started");
+    print_logs();
     printfinit();
     printf("\n");
     printf("xv6 kernel is booting\n");
